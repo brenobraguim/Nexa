@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexa - Criar Conta</title>
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body class="bg-[#1a1a1a] min-h-screen flex justify-center items-center m-0 p-0 font-sans">
+    <div class="flex flex-col md:flex-row w-full max-w-[1200px] min-h-screen md:min-h-0 bg-nexaBgMain md:overflow-hidden">
+        <div class="hidden md:block flex-1 bg-cover bg-center" style="background-image: url('./images/background.png');"></div>
+        <div class="flex-[1.2] p-5 sm:p-8 md:p-[40px_60px] flex flex-col justify-center text-white">
+            <div class="text-center mb-7">
+                <img src="./images/logo-nexa.png" alt="Nexa Logo" class="w-full max-w-[280px] h-auto mx-auto mb-5 object-contain">
+                <h1 class="text-2xl sm:text-3xl font-medium mb-1">Criar Conta</h1>
+                <p class="text-nexaTextSec text-sm">Preencha os dados para começar</p>
+            </div>
+            <form class="flex flex-col gap-[18px]">
+                <div class="flex flex-col gap-1.5">
+                    <label for="nome" class="text-xs sm:text-sm text-nexaTextSec pl-1">Nome Completo</label>
+                    <input type="text" id="nome" autocomplete="name" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <label for="email" class="text-xs sm:text-sm text-nexaTextSec pl-1">E-mail</label>
+                    <input type="email" id="email" autocomplete="email" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                </div>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="cpf" class="text-xs sm:text-sm text-nexaTextSec pl-1">CPF</label>
+                        <input type="text" id="cpf" placeholder="000.000.000-00" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="nascimento" class="text-xs sm:text-sm text-nexaTextSec pl-1">Data de Nascimento</label>
+                        <input type="text" id="nascimento" placeholder="   /      /   " class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base text-center tracking-[2px] outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row sm:items-end gap-5">
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="cep" class="text-xs sm:text-sm text-nexaTextSec pl-1">CEP</label>
+                        <input type="text" id="cep" placeholder="00000-000" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                    <button type="button" class="w-full sm:w-auto h-12 px-[30px] bg-nexaBtnBlue text-white border-none rounded-[12px] text-sm font-medium whitespace-nowrap cursor-pointer hover:bg-[#3b4e85] transition-colors">Buscar CEP</button>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <label for="logradouro" class="text-xs sm:text-sm text-nexaTextSec pl-1">Logradouro</label>
+                    <input type="text" id="logradouro" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                </div>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="numero" class="text-xs sm:text-sm text-nexaTextSec pl-1">Número</label>
+                        <input type="text" id="numero" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="complemento" class="text-xs sm:text-sm text-nexaTextSec pl-1">Complemento</label>
+                        <input type="text" id="complemento" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                </div>
+                <div class="flex flex-col sm:flex-row gap-5">
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="cidade" class="text-xs sm:text-sm text-nexaTextSec pl-1">Cidade</label>
+                        <input type="text" id="cidade" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                    <div class="flex flex-col gap-1.5 flex-1">
+                        <label for="estado" class="text-xs sm:text-sm text-nexaTextSec pl-1">Estado</label>
+                        <input type="text" id="estado" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                    </div>
+                </div>
+                <div class="flex flex-col gap-1.5">
+                    <label for="senha" class="text-xs sm:text-sm text-nexaTextSec pl-1">Digite sua senha</label>
+                    <input type="password" id="senha" class="w-full h-12 bg-nexaBgInput border border-transparent rounded-[12px] text-white px-4 text-base outline-none focus:border-gray-500 transition-colors">
+                </div>
+                <div class="flex justify-center sm:justify-end mt-6">
+                    <button type="submit" class="w-full sm:w-auto h-12 px-[25px] bg-nexaBtnBlue text-white border-none rounded-[12px] text-sm font-medium whitespace-nowrap cursor-pointer hover:bg-[#3b4e85] transition-colors">
+                        Criar Conta
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>

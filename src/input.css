@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+@theme {
+  --color-nexaBgMain: #424242;
+  --color-nexaBgInput: #2b2b2b;
+  --color-nexaTextSec: #a0a0a0;
+  --color-nexaBtnBlue: #4d64a6;
+}
